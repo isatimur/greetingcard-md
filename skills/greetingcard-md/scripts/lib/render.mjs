@@ -119,6 +119,7 @@ function panel(p, ctx, theme, { flow = false } = {}) {
     hero: ctx.hero,
     occasion: ctx.occasion,
     rtl: ctx.rtl,
+    lang: ctx.lang,
     fold,
     hasText: p.role === 'front' || p.role === 'inside-2' || Boolean(p.role === 'back' ? ctx.data.back : ctx.inside1),
     rnd: rng(ctx.seed ^ hash(p.role)),
@@ -193,7 +194,7 @@ ${body}
 export function renderCard(card, { theme, paper, fold, marks: withMarks = true, webfonts = true } = {}) {
   const t = pickTheme(theme || card.data?.theme || DEFAULT_THEME);
   const ctx = context(card, { paper, fold });
-  const guide = `<aside class="guide"><h2>How to print and fold: ${ctx.fold}-fold card on ${esc(PAPERS[ctx.paper].label)}</h2><ol>${foldGuide(ctx.fold, ctx.rtl)
+  const guide = `<aside class="guide" lang="en" dir="ltr"><h2>How to print and fold: ${ctx.fold}-fold card on ${esc(PAPERS[ctx.paper].label)}</h2><ol>${foldGuide(ctx.fold, ctx.rtl)
     .map((s) => `<li>${esc(s)}</li>`)
     .join('')}</ol></aside>`;
   return page({ ctx, themes: [t], body: `${guide}\n${sheets(ctx, t, withMarks)}`, webfonts });
