@@ -92,7 +92,7 @@ ${S}.role-front .txt{top:56%;padding:0 6mm 9mm}
 ${S}.role-front .in{margin:auto 0;text-align:center}
 ${S}.role-front .in:lang(en)::before{content:attr(data-occ);display:inline-block;font-weight:800;font-size:.72em;letter-spacing:.16em;text-transform:uppercase;background:${TANG};color:#fff;padding:.3em .8em;transform:rotate(-2deg);box-shadow:.5mm .7mm 0 rgba(28,20,60,.22);margin-bottom:1.1em}
 ${S} .headline{display:inline-block;font-family:Caprasimo,"Cooper Black","Arial Rounded MT Bold",Georgia,serif;font-weight:400;font-size:2.35em;line-height:1.05;background:#fff;color:${INK};padding:.32em .5em .38em;transform:rotate(-1.6deg);box-shadow:.7mm .9mm 0 rgba(28,20,60,.24);text-wrap:balance}
-${S} .subhead{display:block;margin:1em auto 0;width:fit-content;max-width:100%;font-weight:700;font-size:.98em;line-height:1.3;background:${SUN};padding:.3em .8em;transform:rotate(1.2deg);box-shadow:.5mm .7mm 0 rgba(28,20,60,.2)}
+${S} .subhead{display:block;margin:1em auto 0;width:fit-content;max-width:100%;font-weight:700;font-size:.98em;line-height:1.3;text-wrap:balance;background:${SUN};padding:.3em .8em;transform:rotate(1.2deg);box-shadow:.5mm .7mm 0 rgba(28,20,60,.2)}
 ${S}.role-back .txt{top:auto;height:24%;padding:0 10mm 8mm}
 ${S}.role-back .in{margin:auto 0 0;text-align:center}
 ${S} .credit{font-weight:700;font-size:.95em;line-height:1.35;text-wrap:balance}

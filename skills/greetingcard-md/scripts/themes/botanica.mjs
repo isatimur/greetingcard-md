@@ -1,10 +1,11 @@
 // Letterpress botanical: two inks (bottle green and rose), engraved line
 // work with fine hatching, a double rule, and old-style Fell type.
 
-import { hero, place, fitTo, leaf, sprig, draw, svg, scatter } from '../lib/art.mjs';
+import { hero, place, fitTo, leaf, sprig, star, draw, svg } from '../lib/art.mjs';
 
 const INK = '#1f4a3a';
 const ROSE = '#b8475f';
+const WASH = '#f8e9eb';
 
 function style(p) {
   switch (p.role) {
@@ -48,10 +49,19 @@ function art(role, { w, h, hero: kind, rnd, hasText }) {
       }),
     );
   if (role === 'front') {
+    // A rose-washed medallion with a ringed edge holds the hero, so the cover reads as finished.
+    const cx = w / 2;
+    const cy = h * 0.29;
+    const R = w * 0.31;
+    const beads = Array.from({ length: 28 }, (_, i) => {
+      const a = (i / 28) * Math.PI * 2;
+      return `<circle cx="${(cx + Math.cos(a) * (R + 2.6)).toFixed(2)}" cy="${(cy + Math.sin(a) * (R + 2.6)).toFixed(2)}" r=".6" fill="${ROSE}"/>`;
+    }).join('');
+    inner += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${WASH}" stroke="${INK}" stroke-width=".5"/><circle cx="${cx}" cy="${cy}" r="${R - 2}" fill="none" stroke="${INK}" stroke-width=".18"/>${beads}`;
     inner += draw(garland(h * 0.3, h * 0.5), style);
-    const hp = fitTo(hero(kind, rnd), { cx: w / 2, cy: h * 0.29, w: w * 0.6, h: h * 0.4 });
-    inner += draw(hp, style);
-    inner += draw(scatter(rnd, 5, { x: w * 0.2, y: 10, w: w * 0.6, h: h * 0.4 }, { x0: w * 0.15, x1: w * 0.85, y0: h * 0.06, y1: h * 0.5 }, ['b', 'c']), style);
+    inner += draw(fitTo(hero(kind, rnd), { cx, cy, w: R * 1.4, h: R * 1.62 }), style);
+    const spark = [[0.2, 0.1, 3.4], [0.8, 0.12, 2.6], [0.17, 0.46, 2.4], [0.83, 0.44, 3.2]].flatMap(([fx, fy, s]) => place([star(4, s, s * 0.28, 'c')], { x: w * fx, y: h * fy }));
+    inner += draw(spark, style);
   } else if (role === 'back') {
     inner += draw(place(sprig({ len: h * 0.34, leafLen: 10, leafWid: 3.4, pairs: 6, bend: 5, roles: ['a', 'b'] }), { x: w / 2, y: h * 0.56 }), style);
   } else if (!hasText) {

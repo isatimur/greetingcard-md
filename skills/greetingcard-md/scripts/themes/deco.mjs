@@ -96,11 +96,11 @@ function art(role, { w, h, hero: kind, rnd, hasText }) {
     inner += cornerFans(w, h, G, 0.35);
     inner += frames(w, h, G, 0.5);
     const cx = w / 2;
-    const cy = h * 0.36;
-    inner += sunburst(cx, cy, w * 0.235, w * 0.43, G, 0.55);
-    inner += `<circle cx="${cx}" cy="${cy}" r="${w * 0.22}" fill="#0f2150" stroke="${G}" stroke-width=".9"/><circle cx="${cx}" cy="${cy}" r="${w * 0.205}" fill="none" stroke="${G}" stroke-width=".3"/>`;
-    inner += draw(fitTo(hero(kind, rnd), { cx, cy, w: w * 0.3, h: w * 0.3 }), goldInk);
-    inner += diamondRule(cx, h * 0.62, w * 0.3, G);
+    const cy = h * 0.37;
+    inner += sunburst(cx, cy, w * 0.285, w * 0.44, G, 0.55);
+    inner += `<circle cx="${cx}" cy="${cy}" r="${w * 0.27}" fill="#0f2150" stroke="${G}" stroke-width=".9"/><circle cx="${cx}" cy="${cy}" r="${w * 0.25}" fill="none" stroke="${G}" stroke-width=".3"/><circle cx="${cx}" cy="${cy}" r="${w * 0.225}" fill="none" stroke="${G}" stroke-width=".2" stroke-dasharray=".6 1.6" stroke-linecap="round"/>`;
+    inner += draw(fitTo(hero(kind, rnd), { cx, cy, w: w * 0.4, h: w * 0.44 }), goldInk);
+    inner += diamondRule(cx, h * 0.665, w * 0.3, G);
   } else if (role === 'back') {
     inner += `<rect width="${w}" height="${h}" fill="${NAVY}"/>`;
     inner += frames(w, h, G, 0.5);
@@ -127,12 +127,20 @@ function art(role, { w, h, hero: kind, rnd, hasText }) {
 
 const S = '.theme-deco';
 const css = `
-${S}{color:${NAVY};font-family:"Josefin Sans","Avenir Next","Gill Sans","Helvetica Neue",sans-serif}
+${S}{color:${NAVY};font-family:"Josefin Sans","Avenir Next","Gill Sans","Helvetica Neue","Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,sans-serif}
+${S}:lang(ar),${S}:lang(fa),${S}:lang(ur){font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,"Josefin Sans",sans-serif}
+${S}:lang(ar) .headline,${S}:lang(fa) .headline,${S}:lang(ur) .headline,${S}:lang(ar) .msg h2,${S}:lang(ar) .msg .sign{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,serif;font-weight:700}
+${S}:lang(ar) *,${S}:lang(fa) *,${S}:lang(ur) *{letter-spacing:0!important;text-transform:none!important}
+${S}:lang(ar) .headline{font-size:2.5em;line-height:1.4}
+${S}:lang(ar) .subhead{font-size:1.05em}
+${S}:lang(ar) .credit{font-size:.95em}
+${S}:lang(ar) .msg{font-size:1.14em;line-height:1.95}
 ${S}.role-front{color:${GOLD}}
-${S}.role-front .txt{top:65%;padding:0 12mm 10mm}
-${S}.role-front .in{margin:0 0 auto;text-align:center}
+${S}.role-front .txt{top:69%;padding:0 15mm 11mm}
+${S}.role-front .in{margin:auto 0;text-align:center}
 ${S}.role-front .in:lang(en)::before{content:attr(data-occ);display:block;font-weight:600;font-size:.7em;letter-spacing:.42em;text-transform:uppercase;color:#f1d98e;margin-bottom:.7em}
 ${S} .headline{font-family:Limelight,"Poiret One","Didot","Bodoni 72",serif;font-weight:400;font-size:2.15em;line-height:1.12;letter-spacing:.03em;color:${GOLD};text-wrap:balance}
+${S}.fold-quarter.role-front .txt{top:68%;padding:0 10mm 8mm}
 ${S}.fold-quarter .headline{font-size:1.65em}
 ${S}.fold-quarter .subhead{font-size:.86em;letter-spacing:.1em}
 ${S} .subhead{margin-top:.9em;font-weight:400;font-size:.9em;line-height:1.5;letter-spacing:.18em;text-transform:uppercase;color:#f1e4bd;text-wrap:balance}
