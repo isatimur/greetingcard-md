@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greetingcard MD · Write a greeting in Markdown and print a folded card at home.</title>
+<meta name="description" content="Write a greeting in Markdown and print a folded card at home. An open-source agent skill and zero-dependency Node CLI with five themes.">
+<link rel="canonical" href="https://isatimur.github.io/greetingcard-md/">
+<meta name="theme-color" content="#f1f3f5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Greetingcard MD">
+<meta property="og:description" content="Write a greeting in Markdown and print a folded card at home.">
+<meta property="og:url" content="https://isatimur.github.io/greetingcard-md/">
+<meta property="og:image" content="https://isatimur.github.io/greetingcard-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Greetingcard MD: three printed greeting cards in different themes, fanned over a fold line.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="#top"><img src="favicon.svg" alt="" width="30" height="30">Greetingcard MD</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a class="gh" href="https://github.com/isatimur/greetingcard-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Agent skill + CLI</p>
+        <h1>Write a greeting. <em>Fold</em> the card.</h1>
+        <p class="lede">Write a greeting in Markdown and print a folded card at home.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#themes">See the five themes</a>
+        </div>
+        <pre class="snip" aria-label="A card file"><s>---</s>
+<i>occasion:</i> <b>birthday</b>
+<i>headline:</i> <b>Happy Birthday, Marguerite</b>
+<i>back:</i> <b>Folded and inked by the Hollis family</b>
+<s>---</s>
+
+# Dear Marguerite
+Another year, another row of sweet peas.
+~ With love, Tom and Ines</pre>
+      </div>
+      <div class="fan">
+        <figure><img src="shots/botanica.jpg" alt="A birthday card cover in the botanica theme: line-drawn balloons and leaves in green and rose ink." width="561" height="794"></figure>
+        <figure><img src="shots/riso.jpg" alt="The same birthday cover in the riso theme: overprinted pink and blue balloons above a bold blue band." width="561" height="794"></figure>
+        <figure><img src="shots/deco.jpg" alt="The same birthday cover in the deco theme: gold sunburst and balloons on deep navy." width="561" height="794"></figure>
+        <p class="fan-note">Real output. One file, three themes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch">
+    <div class="wrap">
+      <p>One Markdown file in. <mark>One sheet of paper out.</mark> Fold it, and every panel reads the right way up.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps, <em>no design work</em></h2>
+        <p>The theme draws the front art. There are no stock photos. You bring the words.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <h3>Write</h3>
+          <p>Tell your agent what the card is for. It writes the file with your words and checks it.</p>
+<pre>occasion: thank-you
+headline: Thank you, Pablo!
+fold: half
+paper: letter
+theme: riso</pre>
+        </li>
+        <li class="step">
+          <h3>Print one sheet</h3>
+          <p>A half-fold card prints on both sides of one sheet. Outside first.</p>
+          <img src="shots/sheet-half-outside.jpg" alt="The outside of a half-fold card on a landscape sheet: the back panel on the left, the front panel on the right, with small fold marks at the top and bottom edge." width="1123" height="794" loading="lazy">
+        </li>
+        <li class="step">
+          <h3>Fold</h3>
+          <p>A quarter-fold card prints on one side. The top row is upside down on purpose.</p>
+          <img src="shots/sheet-quarter.jpg" alt="A quarter-fold card on a portrait sheet: back and front panels upright on the bottom row, the two inside pages turned upside down on the top row." width="816" height="1056" loading="lazy">
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="folds">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Two folds</p>
+        <h2>Half-fold or <em>quarter-fold</em></h2>
+        <p>Pick the fold in the front matter. Both work on A4 and US Letter.</p>
+      </div>
+      <div class="folds">
+        <div class="fold">
+          <h3>Half-fold</h3>
+          <p>The classic card. One landscape sheet, printed on both sides.</p>
+          <div class="pair two">
+            <figure><img src="shots/sheet-half-outside.jpg" alt="Half-fold side 1: back and front panels side by side." width="1123" height="794" loading="lazy"><figcaption>Side 1: back | front</figcaption></figure>
+            <figure><img src="shots/sheet-half-inside.jpg" alt="Half-fold side 2: the page behind the cover on the left, the message page on the right." width="1123" height="794" loading="lazy"><figcaption>Side 2: inside</figcaption></figure>
+          </div>
+          <ol>
+            <li>Print double-sided. Choose "flip on short edge".</li>
+            <li>Fold along the centre line, cover outside.</li>
+          </ol>
+        </div>
+        <div class="fold">
+          <h3>Quarter-fold</h3>
+          <p>One portrait sheet, one side. Any printer will do.</p>
+          <figure><img src="shots/sheet-quarter.jpg" alt="Quarter-fold sheet with the top row turned 180 degrees." width="816" height="1056" loading="lazy" style="max-width:320px"><figcaption>Top row turned 180 degrees</figcaption></figure>
+          <ol>
+            <li>Fold the top half back, away from you.</li>
+            <li>Fold the left half back. The cover is bottom right.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Themes</p>
+        <h2>Five looks, <em>five voices</em></h2>
+        <p>Each theme has its own type, layout and way of drawing the cover. The small card is the message page.</p>
+      </div>
+      <div class="themes">
+        <article class="theme">
+          <div class="imgs"><img src="shots/botanica.jpg" alt="Botanica cover: engraved balloons and leaf garlands inside a double rule." width="561" height="794" loading="lazy"><img class="in2" src="shots/botanica-inside.jpg" alt="Botanica message page: old-style serif text under a small sprig." width="561" height="794" loading="lazy"></div>
+          <h3>botanica</h3>
+          <p>Letterpress botanical. Two inks, engraved leaves.</p>
+          <a class="more" href="examples/theme-botanica.html">Open the card</a>
+        </article>
+        <article class="theme">
+          <div class="imgs"><img src="shots/riso.jpg" alt="Riso cover: overprinted pink sun and balloons above a blue band with a yellow headline." width="561" height="794" loading="lazy"><img class="in2" src="shots/riso-inside.jpg" alt="Riso message page: fat rounded headline and blue text with pink and yellow shapes." width="561" height="794" loading="lazy"></div>
+          <h3>riso</h3>
+          <p>Bold riso pop. Overprint, halftone, fat type.</p>
+          <a class="more" href="examples/theme-riso.html">Open the card</a>
+        </article>
+        <article class="theme">
+          <div class="imgs"><img src="shots/washi.jpg" alt="Washi cover: a vertical headline, a red sun and grey ink balloons on white." width="561" height="794" loading="lazy"><img class="in2" src="shots/washi-inside.jpg" alt="Washi message page: airy serif text beside a thin vertical rule." width="561" height="794" loading="lazy"></div>
+          <h3>washi</h3>
+          <p>Minimal Japanese. Sumi ink, one red seal, wide silence.</p>
+          <a class="more" href="examples/theme-washi.html">Open the card</a>
+        </article>
+        <article class="theme">
+          <div class="imgs"><img src="shots/deco.jpg" alt="Deco cover: a gold sunburst medallion with balloons on deep navy." width="561" height="794" loading="lazy"><img class="in2" src="shots/deco-inside.jpg" alt="Deco message page: navy text in a chamfered frame with gold fans." width="561" height="794" loading="lazy"></div>
+          <h3>deco</h3>
+          <p>Art deco. Gold on navy, sunburst, tall capitals.</p>
+          <a class="more" href="examples/theme-deco.html">Open the card</a>
+        </article>
+        <article class="theme">
+          <div class="imgs"><img src="shots/collage.jpg" alt="Collage cover: cut-paper balloons on coloured shapes with a taped-on headline label." width="561" height="794" loading="lazy"><img class="in2" src="shots/collage-inside.jpg" alt="Collage message page: friendly sans text with cut-paper corners." width="561" height="794" loading="lazy"></div>
+          <h3>collage</h3>
+          <p>Hand-cut paper. Scissor edges, soft shadows, taped labels.</p>
+          <a class="more" href="examples/theme-collage.html">Open the card</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="check" id="proof">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Print check</p>
+        <h2>Every panel is <em>measured</em></h2>
+        <p>The check prints every example in every theme, fold and paper to PDF in a real browser, then measures the result.</p>
+      </div>
+      <ul class="checks">
+        <li><strong>Page count and size</strong>Two pages for a half-fold, one for a quarter-fold, on the exact sheet.</li>
+        <li><strong>Panels in place</strong>Each panel sits where the fold says it should, to a fraction of a millimetre.</li>
+        <li><strong>Fold marks</strong>The tick marks sit exactly on the panel edges, at the middle of the sheet.</li>
+        <li><strong>Turned 180 degrees</strong>The top row of a quarter-fold is turned. Every other panel is upright.</li>
+        <li><strong>Safe area</strong>Every line of text stays 10 mm inside the panel, clear of the printer's edge.</li>
+        <li><strong>Readable size</strong>Text that has to shrink never goes below 8 pt. Run <code>npm run print-check</code> to see it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2>Pick the way <em>you work</em></h2>
+        <p>The engine has no dependencies. It needs Node 20 or newer.</p>
+      </div>
+      <div class="install">
+        <div class="inst">
+          <h3>Claude Code plugin</h3>
+          <p>Inside Claude Code.</p>
+          <pre>/plugin marketplace add isatimur/greetingcard-md</pre>
+          <pre>/plugin install greetingcard-md@greetingcard-md</pre>
+        </div>
+        <div class="inst">
+          <h3>skills.sh</h3>
+          <p>For Cursor, Codex and other agents.</p>
+          <pre>npx skills add isatimur/greetingcard-md</pre>
+        </div>
+        <div class="inst">
+          <h3>Command line</h3>
+          <p>Run the CLI straight from GitHub.</p>
+          <pre>npx github:isatimur/greetingcard-md render card.md --out card.html</pre>
+        </div>
+      </div>
+      <p class="note">Then ask your agent: "Make a thank-you card for Pablo. He lent us a ladder on moving day." PDF export needs Playwright. Without it, print from the browser.</p>
+    </div>
+  </section>
+
+  <section id="examples">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Examples</p>
+        <h2>Seven <em>made-up</em> cards</h2>
+        <p>Every person and house here is invented. Open one to see the full sheet.</p>
+      </div>
+      <div class="examples">
+        <a class="ex" href="examples/birthday.html"><img src="shots/ex-birthday.jpg" alt="Birthday cover in botanica." width="561" height="794" loading="lazy"><strong>Birthday</strong><span>botanica · half-fold</span></a>
+        <a class="ex" href="examples/thank-you.html"><img src="shots/ex-thank-you.jpg" alt="Thank-you cover in riso." width="528" height="816" loading="lazy"><strong>Thank you</strong><span>riso · half-fold</span></a>
+        <a class="ex" href="examples/new-baby.html"><img src="shots/ex-new-baby.jpg" alt="New-baby cover in washi, with a crescent moon." width="408" height="528" loading="lazy"><strong>New baby</strong><span>washi · quarter-fold</span></a>
+        <a class="ex" href="examples/sympathy.html"><img src="shots/ex-sympathy.jpg" alt="Sympathy cover in deco, gold sprig on navy." width="528" height="816" loading="lazy"><strong>Sympathy</strong><span>deco · half-fold</span></a>
+        <a class="ex" href="examples/holiday.html"><img src="shots/ex-holiday.jpg" alt="Holiday cover in collage, with a cut-paper fir branch." width="408" height="528" loading="lazy"><strong>Holiday</strong><span>collage · quarter-fold</span></a>
+        <a class="ex" href="examples/congratulations-ar.html"><img src="shots/ex-congratulations-ar.jpg" alt="Arabic congratulations cover in deco, mirrored so the card opens from the right." width="561" height="794" loading="lazy"><strong>Congratulations (Arabic)</strong><span>deco · right to left</span></a>
+        <a class="ex" href="examples/thank-you-ja.html"><img src="shots/ex-thank-you-ja.jpg" alt="Japanese thank-you cover in washi, with a vertical headline." width="561" height="794" loading="lazy"><strong>Thank you (Japanese)</strong><span>washi · vertical headline</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2>More agent skills</h2>
+    <ul class="more-skills">
+      <li><a href="https://github.com/isatimur/presentation-md">presentation-md</a></li>
+      <li><a href="https://github.com/isatimur/menu-md">menu-md</a></li>
+      <li><a href="https://github.com/isatimur/invoice-md">invoice-md</a></li>
+      <li><a href="https://github.com/isatimur/certificate-md">certificate-md</a></li>
+    </ul>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/greetingcard-md">Source on GitHub</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

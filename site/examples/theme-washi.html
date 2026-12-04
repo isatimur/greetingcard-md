@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-fold="half">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Marguerite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--sw:297mm;--sh:210mm;--base:12pt}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d3;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:32px 16px 56px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1d1f22}
+.guide{max-width:46rem;background:#fff;border-radius:10px;padding:18px 22px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.guide h2{font-size:1.05rem;margin-bottom:8px}
+.guide ol{padding-inline-start:1.3em}
+.guide li+li{margin-top:4px}
+.sheetwrap{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+.cap{font-size:.85rem;color:#4b4f55}
+.sheet{position:relative;flex:none;width:var(--sw);height:var(--sh);background:#fff;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.16)}
+.panel{position:absolute;left:var(--x);top:var(--y);width:var(--pw);height:var(--ph)}
+.panel[data-rot="180"]{transform:rotate(180deg)}
+.plate{position:absolute;inset:10mm;overflow:hidden;font-size:calc(var(--k) * var(--scale,1) * var(--base))}
+.art{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.txt{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;flex-direction:column;overflow:hidden;overflow-wrap:anywhere}
+.in{margin:auto 0;width:100%}
+.mark{position:absolute;background:#8d8f93}
+.msg p+p,.msg p+ul,.msg ul+p,.msg p+blockquote,.msg blockquote+p,.msg h2+p{margin-top:.7em}
+.msg ul{list-style:none}
+.msg li{position:relative;padding-inline-start:1.2em}
+.msg li+li{margin-top:.2em}
+.pvrow{display:flex;gap:28px;align-items:flex-start;zoom:.5}
+.pvrow .panel{position:relative;left:auto;top:auto;flex:none}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;background:#fff;border-radius:12px;padding:22px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+@media print{
+  html,body{width:var(--sw)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .guide,.cap{display:none}
+  .sheetwrap{display:block;break-after:page}
+  .sheetwrap:last-of-type{break-after:auto}
+  .sheet{box-shadow:none}
+}
+
+.theme-washi{color:#1b1b1d;font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",Georgia,serif}
+.theme-washi.role-front .txt{overflow:hidden}
+.theme-washi.role-front .in{position:absolute;top:8mm;right:10mm;width:auto;max-height:56%;margin:0;writing-mode:vertical-rl;text-align:start}
+.theme-washi.role-front .in:lang(ar),.theme-washi.role-front .in:lang(he),.theme-washi.role-front .in:lang(fa),.theme-washi.role-front .in:lang(ur){writing-mode:horizontal-tb;max-height:none;width:calc(100% - 20mm);left:10mm}
+.theme-washi .headline{font-weight:500;font-size:2.05em;line-height:1.35;letter-spacing:.1em;font-feature-settings:"palt"}
+.theme-washi .subhead{font-size:.95em;line-height:1.9;letter-spacing:.2em;margin-inline-end:1.4em;color:#4b4b4f;font-weight:400}
+.theme-washi.role-back .txt{top:auto;height:26%;padding:0 9mm 6mm}
+.theme-washi.role-back .in{margin:auto 0 0;text-align:center}
+.theme-washi .credit{font-size:.82em;line-height:1.8;letter-spacing:.14em;color:#4b4b4f}
+.theme-washi.role-inside-1 .txt,.theme-washi.role-inside-2 .txt{top:15%;bottom:7%;padding:0 11mm 0 15mm}
+.theme-washi.role-inside-1 .in,.theme-washi.role-inside-2 .in{margin:0 0 auto}
+.theme-washi .msg{font-size:1.02em;line-height:1.9;letter-spacing:.03em;font-weight:400;text-align:start}
+.theme-washi .msg h2{font-weight:700;font-size:1.12em;letter-spacing:.14em;margin-bottom:.7em}
+.theme-washi .msg h2::before{content:"";display:inline-block;width:.46em;height:.46em;background:#d8321f;margin-inline-end:.7em;vertical-align:.08em}
+.theme-washi .msg blockquote{padding-inline-start:1.2em;border-inline-start:.25mm solid #1b1b1d;color:#3b3b3e}
+.theme-washi .msg .sign{margin-top:1.2em;text-align:end;font-size:1.08em;letter-spacing:.12em}
+.theme-washi .msg hr.orn{border:0;border-top:.2mm solid #1b1b1d;width:12mm;margin:1.4em 0}
+
+</style>
+</head>
+<body>
+<aside class="guide"><h2>How to print and fold: half-fold card on A4</h2><ol><li>Print both pages on one sheet, double-sided. Choose &quot;flip on short edge&quot;. Turn off &quot;fit to page&quot;.</li><li>If the inside prints upside down, print again with &quot;flip on long edge&quot;.</li><li>Fold the sheet in half along the centre line, with the cover on the outside.</li><li>The cover is on the right. The card opens from the left.</li></ol></aside>
+<div class="sheetwrap"><p class="cap">Side 1: outside (page 1 of 2)</p>
+<section class="sheet" data-sheet="outside" style="--sw:297mm;--sh:210mm">
+<div class="panel" data-role="back" data-rot="0" style="--x:0mm;--y:0mm;--pw:148.5mm;--ph:210mm">
+<div class="plate theme-washi role-back fold-half" style="--k:1.0708"><svg class="art" viewBox="0 0 128.5 190" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M55.25 133L73.25 133" stroke="#1b1b1d" stroke-width=".4" stroke-linecap="round"/><rect x="60.75" y="106.4" width="7" height="7" fill="#d8321f"/><rect x="62.29" y="107.94000000000001" width="3.9200000000000004" height="3.9200000000000004" fill="none" stroke="#fff" stroke-width="0.56"/></svg><div class="txt"><div class="in"><p class="credit" dir="auto">Folded and inked by the Hollis family, Alder Lane</p></div></div></div>
+</div>
+<div class="panel" data-role="front" data-rot="0" style="--x:148.5mm;--y:0mm;--pw:148.5mm;--ph:210mm">
+<div class="plate theme-washi role-front fold-half" style="--k:1.0708"><svg class="art" viewBox="0 0 128.5 190" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="38.55" cy="38" r="10.922500000000001" fill="#d8321f"/><path d="M41.34 123.58L41.46 125.59L41.34 127.6L40.98 129.55L40.4 131.41L39.59 133.14L38.57 134.7L37.38 136.07L36.03 137.2L34.54 138.1L32.96 138.72L31.31 139.06L29.62 139.12L27.94 138.89L26.28 138.38L24.7 137.59L23.21 136.55L21.86 135.28L20.66 133.79L19.65 132.12L18.84 130.31L18.24 128.39L17.88 126.4L17.76 124.39L17.88 122.38L18.24 120.43L18.83 118.57L19.64 116.84L20.65 115.28L21.84 113.92L23.2 112.78L24.68 111.89L26.26 111.26L27.91 110.92L29.6 110.86L31.29 111.09L32.94 111.6L34.52 112.39L36.01 113.43L37.36 114.71L38.56 116.19L39.58 117.86L40.39 119.67L40.98 121.59Z" fill="#1b1b1d" fill-opacity=".82"/><path d="M29.77 142.11L31.28 138.83L33.52 141.65Z" fill="#1b1b1d" fill-opacity=".82"/><path d="M31.62 141.64L33.47 143.06L34.06 144.62L33.11 146.37L31.46 148.21L30.53 149.96L31.16 151.52L33.02 152.93L34.85 154.34L35.42 155.91L34.43 157.67L32.79 159.5L31.88 161.25L32.54 162.8L34.41 164.21L36.23 165.63L36.77 167.2" fill="none" stroke="#1b1b1d" stroke-width=".95" stroke-linecap="round" stroke-linejoin="round"/><path d="M60.74 114.77L60.53 116.96L60.05 119.1L59.32 121.14L58.37 123.04L57.19 124.76L55.83 126.27L54.31 127.53L52.65 128.52L50.9 129.22L49.09 129.62L47.25 129.7L45.42 129.47L43.65 128.93L41.96 128.09L40.39 126.97L38.97 125.59L37.73 123.98L36.7 122.17L35.9 120.2L35.34 118.11L35.03 115.94L34.99 113.74L35.21 111.54L35.69 109.4L36.41 107.36L37.37 105.46L38.54 103.74L39.9 102.24L41.43 100.97L43.08 99.98L44.83 99.28L46.65 98.88L48.49 98.8L50.31 99.03L52.09 99.57L53.78 100.41L55.35 101.53L56.77 102.91L58 104.52L59.03 106.33L59.84 108.3L60.4 110.39L60.7 112.56Z" fill="#1b1b1d" fill-opacity=".22"/><path d="M45.07 132.71L47.26 129.45L49.19 132.88Z" fill="#1b1b1d" fill-opacity=".22"/><path d="M47.14 132.54L48.88 134.38L49.25 136.17L47.91 137.89L45.83 139.58L44.52 141.3L44.92 143.09L46.68 144.93L48.41 146.77L48.75 148.56L47.38 150.28L45.3 151.97L44.01 153.69L44.45 155.48L46.22 157.33L47.94 159.17L48.24 160.95" fill="none" stroke="#1b1b1d" stroke-width=".95" stroke-linecap="round" stroke-linejoin="round"/><path d="M74.61 128.64L74.25 130.44L73.67 132.17L72.9 133.8L71.95 135.3L70.84 136.63L69.58 137.76L68.21 138.68L66.76 139.37L65.25 139.8L63.71 139.98L62.18 139.9L60.68 139.56L59.26 138.96L57.92 138.12L56.71 137.06L55.65 135.8L54.76 134.36L54.06 132.78L53.56 131.08L53.27 129.3L53.2 127.47L53.34 125.64L53.71 123.84L54.28 122.11L55.05 120.47L56 118.98L57.12 117.65L58.37 116.51L59.74 115.59L61.19 114.91L62.71 114.47L64.24 114.29L65.77 114.38L67.27 114.72L68.7 115.32L70.03 116.15L71.24 117.21L72.3 118.48L73.19 119.91L73.89 121.5L74.4 123.2L74.69 124.98L74.76 126.81Z" fill="#d8321f"/><path d="M60.12 142.21L62.21 139.69L63.52 142.69Z" fill="#d8321f"/><path d="M61.85 142.24L63.14 143.91L63.3 145.43L62.05 146.74L60.18 147.97L58.95 149.29L59.13 150.8L60.44 152.48L61.72 154.15L61.85 155.66L60.58 156.97L58.71 158.2L57.5 159.52L57.71 161.04L59.03 162.72L60.3 164.39L60.4 165.89" fill="none" stroke="#1b1b1d" stroke-width=".95" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.850000000000001 176.70000000000002L79.67 176.70000000000002" stroke="#1b1b1d" stroke-width=".5" stroke-linecap="round"/></svg><div class="txt"><div class="in" data-occ="Birthday"><h1 class="headline" dir="auto">Happy Birthday, Marguerite</h1><p class="subhead" dir="auto">Seventy-two and still the best gardener on Alder Lane</p></div></div></div>
+</div>
+<i class="mark" data-axis="x" data-at="148.5" style="left:148.375mm;top:6.5mm;width:0.25mm;height:3mm"></i><i class="mark" data-axis="x" data-at="148.5" style="left:148.375mm;top:200.5mm;width:0.25mm;height:3mm"></i>
+</section></div>
+<div class="sheetwrap"><p class="cap">Side 2: inside (page 2 of 2)</p>
+<section class="sheet" data-sheet="inside" style="--sw:297mm;--sh:210mm">
+<div class="panel" data-role="inside-1" data-rot="0" style="--x:0mm;--y:0mm;--pw:148.5mm;--ph:210mm">
+<div class="plate theme-washi role-inside-1 fold-half" style="--k:1.0708"><svg class="art" viewBox="0 0 128.5 190" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M53.27 47.66L55.37 46.97L57.51 46.42L59.68 46.01L61.88 45.74L64.09 45.62L66.31 45.65L68.53 45.83L70.73 46.16L72.90 46.63L75.04 47.24L77.13 48.00L79.17 48.90L81.15 49.93L83.05 51.09L84.87 52.37L86.61 53.77L88.24 55.28L89.77 56.90L91.19 58.61L92.49 60.42L93.67 62.30L94.72 64.26L95.65 66.28L96.43 68.35L97.08 70.47L97.59 72.63L97.95 74.81L98.17 77.01L98.25 79.22L98.19 81.42L97.98 83.62L97.63 85.79L97.14 87.94L96.51 90.05L95.75 92.11L94.86 94.11L93.84 96.05L92.70 97.93L91.45 99.72L90.08 101.42L88.60 103.04L87.03 104.55L85.36 105.96L83.61 107.26L81.78 108.44L79.87 109.50L77.91 110.44L75.88 111.25L73.81 111.92L71.71 112.46L69.57 112.86L67.41 113.13L65.24 113.25L63.07 113.24L60.91 113.08L58.76 112.78L56.63 112.35L54.54 111.78L52.48 111.07L50.48 110.24L48.54 109.27L46.66 108.19L44.86 106.98L43.14 105.66L41.51 104.23L39.98 102.70L38.55 101.08L37.23 99.36L36.02 97.57L34.93 95.70L33.96 93.76L33.12 91.76L32.41 89.72L31.83 87.63L31.39 85.51L31.09 83.37L30.92 81.21L30.90 79.04L31.01 76.88L31.27 74.73L31.66 72.60L32.18 70.50L32.84 68.43L33.64 66.41L34.56 64.45L35.60 62.55L36.77 60.72L38.05 58.96L39.45 57.30L40.96 55.74L41.38 56.17L39.96 57.76L38.63 59.42L37.42 61.17L36.32 62.98L35.34 64.85L34.48 66.78L33.76 68.76L33.16 70.78L32.69 72.83L32.36 74.90L32.15 76.98L32.09 79.07L32.15 81.16L32.35 83.23L32.68 85.29L33.14 87.32L33.72 89.31L34.44 91.26L35.27 93.16L36.22 95.00L37.28 96.77L38.46 98.47L39.74 100.10L41.11 101.63L42.59 103.08L44.15 104.43L45.79 105.68L47.51 106.82L49.30 107.85L51.15 108.76L53.05 109.56L55.01 110.23L57.00 110.78L59.02 111.19L61.07 111.48L63.13 111.64L65.20 111.66L67.26 111.55L69.32 111.30L71.36 110.93L73.37 110.42L75.34 109.78L77.27 109.02L79.15 108.13L80.96 107.11L82.71 105.99L84.38 104.75L85.97 103.40L87.46 101.95L88.86 100.40L90.15 98.77L91.33 97.05L92.39 95.26L93.34 93.40L94.16 91.48L94.85 89.52L95.41 87.51L95.83 85.47L96.12 83.41L96.28 81.33L96.29 79.25L96.17 77.17L95.91 75.11L95.51 73.07L94.99 71.07L94.33 69.10L93.54 67.18L92.63 65.33L91.60 63.53L90.46 61.81L89.21 60.17L87.86 58.62L86.40 57.16L84.86 55.80L83.24 54.54L81.54 53.40L79.77 52.37L77.94 51.46L76.06 50.66L74.13 50.00L72.16 49.46L70.17 49.04L68.16 48.76L66.13 48.61L64.11 48.59L62.09 48.70L60.08 48.94L58.09 49.31L56.13 49.80L54.21 50.42Z" fill="#1b1b1d" fill-opacity=".86"/><circle cx="95.09" cy="133" r="2.6" fill="#d8321f"/></svg><div class="txt"><div class="in"></div></div></div>
+</div>
+<div class="panel" data-role="inside-2" data-rot="0" style="--x:148.5mm;--y:0mm;--pw:148.5mm;--ph:210mm">
+<div class="plate theme-washi role-inside-2 fold-half" style="--k:1.0708"><svg class="art" viewBox="0 0 128.5 190" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M8 28L8 78" stroke="#1b1b1d" stroke-width=".4" stroke-linecap="round"/><circle cx="120.5" cy="182" r="1.5" fill="#d8321f"/></svg><div class="txt"><div class="in"><div class="msg"><h2 dir="auto">Dear Marguerite</h2>
+<p dir="auto">Another year, another row of sweet peas that beat the fence. Thank you for every cutting you left on our doorstep, and for the tea you made us drink while you told us we were doing it wrong.</p>
+<p dir="auto">We hope this year hands you long light, slow mornings, and a cake with too many candles on it.</p>
+<hr class="orn">
+<p dir="auto">Come Saturday at four. Bring your good secateurs. We will bring the lemon cake.</p>
+<p class="sign" dir="auto">With love, Tom, Ines and the twins</p></div></div></div></div>
+</div>
+<i class="mark" data-axis="x" data-at="148.5" style="left:148.375mm;top:6.5mm;width:0.25mm;height:3mm"></i><i class="mark" data-axis="x" data-at="148.5" style="left:148.375mm;top:200.5mm;width:0.25mm;height:3mm"></i>
+</section></div>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.plate').forEach(function(p){var t=p.querySelector('.txt');if(!t)return;function over(){var a=t.getBoundingClientRect(),b=t.firstElementChild.getBoundingClientRect();return t.scrollHeight>t.clientHeight+1||t.scrollWidth>t.clientWidth+1||b.left<a.left-1||b.right>a.right+1||b.top<a.top-1||b.bottom>a.bottom+1}var s=1;p.style.setProperty('--scale','1');while(over()&&s>0.5){s=Math.round((s-0.03)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});document.documentElement.setAttribute('data-min-scale',String(min));document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

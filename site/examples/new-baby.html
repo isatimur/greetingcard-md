@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-fold="quarter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome, little Noa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--sw:210mm;--sh:297mm;--base:11pt}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d3;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:32px 16px 56px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1d1f22}
+.guide{max-width:46rem;background:#fff;border-radius:10px;padding:18px 22px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.guide h2{font-size:1.05rem;margin-bottom:8px}
+.guide ol{padding-inline-start:1.3em}
+.guide li+li{margin-top:4px}
+.sheetwrap{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+.cap{font-size:.85rem;color:#4b4f55}
+.sheet{position:relative;flex:none;width:var(--sw);height:var(--sh);background:#fff;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 44px rgba(0,0,0,.16)}
+.panel{position:absolute;left:var(--x);top:var(--y);width:var(--pw);height:var(--ph)}
+.panel[data-rot="180"]{transform:rotate(180deg)}
+.plate{position:absolute;inset:10mm;overflow:hidden;font-size:calc(var(--k) * var(--scale,1) * var(--base))}
+.art{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.txt{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;flex-direction:column;overflow:hidden;overflow-wrap:anywhere}
+.in{margin:auto 0;width:100%}
+.mark{position:absolute;background:#8d8f93}
+.msg p+p,.msg p+ul,.msg ul+p,.msg p+blockquote,.msg blockquote+p,.msg h2+p{margin-top:.7em}
+.msg ul{list-style:none}
+.msg li{position:relative;padding-inline-start:1.2em}
+.msg li+li{margin-top:.2em}
+.pvrow{display:flex;gap:28px;align-items:flex-start;zoom:.5}
+.pvrow .panel{position:relative;left:auto;top:auto;flex:none}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;background:#fff;border-radius:12px;padding:22px}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+@media print{
+  html,body{width:var(--sw)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .guide,.cap{display:none}
+  .sheetwrap{display:block;break-after:page}
+  .sheetwrap:last-of-type{break-after:auto}
+  .sheet{box-shadow:none}
+}
+
+.theme-washi{color:#1b1b1d;font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",Georgia,serif}
+.theme-washi.role-front .txt{overflow:hidden}
+.theme-washi.role-front .in{position:absolute;top:8mm;right:10mm;width:auto;max-height:56%;margin:0;writing-mode:vertical-rl;text-align:start}
+.theme-washi.role-front .in:lang(ar),.theme-washi.role-front .in:lang(he),.theme-washi.role-front .in:lang(fa),.theme-washi.role-front .in:lang(ur){writing-mode:horizontal-tb;max-height:none;width:calc(100% - 20mm);left:10mm}
+.theme-washi .headline{font-weight:500;font-size:2.05em;line-height:1.35;letter-spacing:.1em;font-feature-settings:"palt"}
+.theme-washi .subhead{font-size:.95em;line-height:1.9;letter-spacing:.2em;margin-inline-end:1.4em;color:#4b4b4f;font-weight:400}
+.theme-washi.role-back .txt{top:auto;height:26%;padding:0 9mm 6mm}
+.theme-washi.role-back .in{margin:auto 0 0;text-align:center}
+.theme-washi .credit{font-size:.82em;line-height:1.8;letter-spacing:.14em;color:#4b4b4f}
+.theme-washi.role-inside-1 .txt,.theme-washi.role-inside-2 .txt{top:15%;bottom:7%;padding:0 11mm 0 15mm}
+.theme-washi.role-inside-1 .in,.theme-washi.role-inside-2 .in{margin:0 0 auto}
+.theme-washi .msg{font-size:1.02em;line-height:1.9;letter-spacing:.03em;font-weight:400;text-align:start}
+.theme-washi .msg h2{font-weight:700;font-size:1.12em;letter-spacing:.14em;margin-bottom:.7em}
+.theme-washi .msg h2::before{content:"";display:inline-block;width:.46em;height:.46em;background:#d8321f;margin-inline-end:.7em;vertical-align:.08em}
+.theme-washi .msg blockquote{padding-inline-start:1.2em;border-inline-start:.25mm solid #1b1b1d;color:#3b3b3e}
+.theme-washi .msg .sign{margin-top:1.2em;text-align:end;font-size:1.08em;letter-spacing:.12em}
+.theme-washi .msg hr.orn{border:0;border-top:.2mm solid #1b1b1d;width:12mm;margin:1.4em 0}
+
+</style>
+</head>
+<body>
+<aside class="guide"><h2>How to print and fold: quarter-fold card on A4</h2><ol><li>Print the page on one side of one sheet. Turn off &quot;fit to page&quot;.</li><li>Fold the top half back, away from you, so the print stays on the outside. Crease it.</li><li>Fold the left half back, away from you. Crease it. The cover is bottom right.</li><li>The top row prints upside down on purpose. It reads right once the card is folded.</li></ol></aside>
+<div class="sheetwrap"><p class="cap">One side only</p>
+<section class="sheet" data-sheet="sheet" style="--sw:210mm;--sh:297mm">
+<div class="panel" data-role="inside-2" data-rot="180" style="--x:0mm;--y:0mm;--pw:105mm;--ph:148.5mm">
+<div class="plate theme-washi role-inside-2 fold-quarter" style="--k:0.9659"><svg class="art" viewBox="0 0 85 128.5" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M8 28L8 78" stroke="#1b1b1d" stroke-width=".4" stroke-linecap="round"/><circle cx="77" cy="120.5" r="1.5" fill="#d8321f"/></svg><div class="txt"><div class="in"><div class="msg"><h2 dir="auto">A small new moon</h2>
+<p dir="auto">You are here, and the whole house is learning your name.</p>
+<p dir="auto">We wish you slow mornings, warm blankets, and a lifetime of people who are glad you came.</p>
+<p class="sign" dir="auto">From all of us at Birch House</p></div></div></div></div>
+</div>
+<div class="panel" data-role="inside-1" data-rot="180" style="--x:105mm;--y:0mm;--pw:105mm;--ph:148.5mm">
+<div class="plate theme-washi role-inside-1 fold-quarter" style="--k:0.9659"><svg class="art" viewBox="0 0 85 128.5" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M35.48 33.43L36.82 33.00L38.19 32.65L39.58 32.39L40.99 32.21L42.40 32.12L43.82 32.12L45.24 32.21L46.65 32.39L48.06 32.66L49.44 33.02L50.81 33.47L52.14 34.00L53.44 34.62L54.71 35.33L55.92 36.11L57.09 36.98L58.20 37.92L59.25 38.94L60.24 40.02L61.15 41.17L61.99 42.38L62.75 43.64L63.42 44.96L64.01 46.32L64.51 47.72L64.92 49.15L65.23 50.61L65.44 52.08L65.56 53.57L65.57 55.07L65.49 56.57L65.30 58.06L65.02 59.54L64.64 61.00L64.16 62.43L63.59 63.83L62.92 65.19L62.17 66.50L61.33 67.76L60.40 68.96L59.40 70.10L58.33 71.17L57.19 72.17L55.98 73.09L54.71 73.93L53.40 74.69L52.03 75.36L50.62 75.93L49.18 76.42L47.71 76.80L46.22 77.09L44.71 77.29L43.20 77.38L41.68 77.38L40.16 77.27L38.65 77.07L37.16 76.77L35.70 76.37L34.26 75.88L32.86 75.29L31.50 74.62L30.18 73.85L28.92 73.01L27.72 72.08L26.58 71.08L25.51 70.00L24.52 68.86L23.60 67.65L22.76 66.39L22.01 65.08L21.34 63.72L20.77 62.32L20.29 60.89L19.91 59.43L19.62 57.95L19.43 56.45L19.34 54.95L19.35 53.45L19.46 51.95L19.67 50.46L19.97 48.99L20.37 47.55L20.86 46.14L21.45 44.77L22.12 43.44L22.88 42.15L23.72 40.93L24.64 39.77L25.64 38.67L26.71 37.66L27.13 38.09L26.16 39.14L25.24 40.25L24.40 41.40L23.63 42.60L22.93 43.85L22.32 45.14L21.79 46.47L21.34 47.83L20.98 49.22L20.71 50.62L20.53 52.04L20.45 53.47L20.45 54.90L20.55 56.33L20.74 57.75L21.02 59.16L21.40 60.54L21.86 61.90L22.41 63.23L23.05 64.52L23.77 65.76L24.57 66.95L25.45 68.09L26.40 69.17L27.42 70.18L28.50 71.12L29.65 71.99L30.85 72.78L32.10 73.49L33.39 74.11L34.72 74.64L36.09 75.08L37.47 75.43L38.88 75.69L40.30 75.85L41.73 75.92L43.15 75.89L44.57 75.76L45.97 75.54L47.35 75.23L48.71 74.82L50.03 74.33L51.32 73.75L52.56 73.09L53.75 72.35L54.88 71.53L55.96 70.65L56.97 69.70L57.92 68.68L58.79 67.61L59.59 66.49L60.31 65.32L60.95 64.11L61.51 62.86L61.99 61.58L62.38 60.28L62.69 58.97L62.91 57.63L63.04 56.30L63.09 54.95L63.05 53.62L62.93 52.29L62.72 50.98L62.44 49.68L62.07 48.41L61.62 47.17L61.10 45.96L60.50 44.79L59.83 43.66L59.09 42.58L58.29 41.56L57.42 40.58L56.50 39.67L55.52 38.81L54.49 38.02L53.41 37.30L52.30 36.65L51.14 36.08L49.95 35.58L48.74 35.16L47.50 34.81L46.24 34.55L44.97 34.37L43.69 34.27L42.41 34.26L41.13 34.33L39.86 34.48L38.61 34.71L37.37 35.03L36.16 35.42Z" fill="#1b1b1d" fill-opacity=".86"/><circle cx="62.9" cy="89.94999999999999" r="2.6" fill="#d8321f"/></svg><div class="txt"><div class="in"></div></div></div>
+</div>
+<div class="panel" data-role="back" data-rot="0" style="--x:0mm;--y:148.5mm;--pw:105mm;--ph:148.5mm">
+<div class="plate theme-washi role-back fold-quarter" style="--k:0.9659"><svg class="art" viewBox="0 0 85 128.5" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M33.5 89.94999999999999L51.5 89.94999999999999" stroke="#1b1b1d" stroke-width=".4" stroke-linecap="round"/><rect x="39" y="71.96000000000001" width="7" height="7" fill="#d8321f"/><rect x="40.54" y="73.50000000000001" width="3.9200000000000004" height="3.9200000000000004" fill="none" stroke="#fff" stroke-width="0.56"/></svg><div class="txt"><div class="in"><p class="credit" dir="auto">Folded by hand at Birch House</p></div></div></div>
+</div>
+<div class="panel" data-role="front" data-rot="0" style="--x:105mm;--y:148.5mm;--pw:105mm;--ph:148.5mm">
+<div class="plate theme-washi role-front fold-quarter" style="--k:0.9659"><svg class="art" viewBox="0 0 85 128.5" preserveAspectRatio="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="25.5" cy="25.700000000000003" r="7.2250000000000005" fill="#d8321f"/><path d="M39.36 95.51L38.52 97.02L37.52 98.42L36.37 99.71L35.08 100.87L33.68 101.88L32.17 102.73L30.59 103.41L28.93 103.92L27.23 104.24L25.51 104.37L23.78 104.31L22.07 104.07L20.39 103.64L18.78 103.03L17.24 102.25L15.79 101.3L14.45 100.21L13.25 98.97L12.18 97.61L11.27 96.14L10.52 94.58L9.95 92.95L9.57 91.26L9.36 89.54L9.35 87.82L9.52 86.1L9.89 84.41L10.43 82.76L11.15 81.19L12.04 79.71L13.08 78.33L14.27 77.07L15.58 75.95L17.02 74.99L18.55 74.18L20.15 73.54L21.82 73.09L23.53 72.82L25.26 72.73L26.98 72.84L26.01 73.31L25.08 73.85L24.19 74.47L23.36 75.17L22.6 75.93L21.89 76.75L21.26 77.62L20.71 78.55L20.23 79.52L19.83 80.52L19.52 81.56L19.3 82.62L19.17 83.69L19.12 84.77L19.17 85.84L19.3 86.92L19.53 87.97L19.84 89.01L20.23 90.01L20.71 90.98L21.27 91.91L21.9 92.78L22.6 93.6L23.37 94.36L24.2 95.05L25.08 95.68L26.01 96.22L26.99 96.69L28 97.07L29.04 97.37L30.1 97.58L31.17 97.7L32.25 97.73L33.33 97.68L34.4 97.53L35.45 97.29L36.48 96.97L37.48 96.56L38.44 96.07Z" fill="#1b1b1d" fill-opacity=".82"/><path d="M46.74 71.63L47.23 74.5L50.04 75.23L47.47 76.58L47.64 79.48L45.56 77.44L42.86 78.51L44.15 75.9L42.3 73.66L45.18 74.08Z" fill="#1b1b1d" fill-opacity=".22"/><path d="M48.88 93.5L49.44 95.9L51.85 96.46L49.44 97.02L48.88 99.43L48.32 97.02L45.92 96.46L48.32 95.9Z" fill="#d8321f"/><path d="M38.01 102.2L38.43 103.95L40.18 104.37L38.43 104.79L38.01 106.55L37.59 104.79L35.83 104.37L37.59 103.95Z" fill="#1b1b1d" fill-opacity=".22"/><path d="M13.11 104.51L13.11 104.46L13.11 104.33L13.14 104.13L13.22 103.89L13.36 103.62L13.58 103.38L13.85 103.18L14.18 103.06L14.54 103.03L14.91 103.09L15.25 103.24L15.55 103.48L15.76 103.78L15.89 104.12L15.91 104.5L15.83 104.89L15.67 105.29L15.44 105.68L15.16 106.07L14.87 106.45L14.59 106.81L14.34 107.15L14.14 107.46L14 107.74L13.92 107.97L13.88 108.13L13.87 108.24L13.88 108.27L13.87 108.24L13.82 108.15L13.72 108.01L13.56 107.83L13.32 107.63L13.01 107.42L12.65 107.2L12.25 106.98L11.84 106.74L11.43 106.5L11.07 106.22L10.76 105.92L10.54 105.59L10.41 105.23L10.39 104.87L10.47 104.51L10.65 104.18L10.91 103.9L11.22 103.7L11.57 103.59L11.92 103.57L12.25 103.65L12.54 103.79L12.77 103.98L12.94 104.17L13.05 104.35L13.1 104.47Z" fill="#d8321f"/><path d="M8.5 119.50500000000001L52.7 119.50500000000001" stroke="#1b1b1d" stroke-width=".5" stroke-linecap="round"/></svg><div class="txt"><div class="in" data-occ="New baby"><h1 class="headline" dir="auto">Welcome, little Noa</h1><p class="subhead" dir="auto">Born in the quiet hour before dawn</p></div></div></div>
+</div>
+<i class="mark" data-axis="x" data-at="105" style="left:104.875mm;top:6.5mm;width:0.25mm;height:3mm"></i><i class="mark" data-axis="x" data-at="105" style="left:104.875mm;top:287.5mm;width:0.25mm;height:3mm"></i><i class="mark" data-axis="y" data-at="148.5" style="left:6.5mm;top:148.375mm;width:3mm;height:0.25mm"></i><i class="mark" data-axis="y" data-at="148.5" style="left:200.5mm;top:148.375mm;width:3mm;height:0.25mm"></i>
+</section></div>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.plate').forEach(function(p){var t=p.querySelector('.txt');if(!t)return;function over(){var a=t.getBoundingClientRect(),b=t.firstElementChild.getBoundingClientRect();return t.scrollHeight>t.clientHeight+1||t.scrollWidth>t.clientWidth+1||b.left<a.left-1||b.right>a.right+1||b.top<a.top-1||b.bottom>a.bottom+1}var s=1;p.style.setProperty('--scale','1');while(over()&&s>0.5){s=Math.round((s-0.03)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});document.documentElement.setAttribute('data-min-scale',String(min));document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "greetingcard-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Write a greeting in Markdown and print a folded card at home. Install via /plugin marketplace add isatimur/greetingcard-md or npx skills add isatimur/greetingcard-md.",
+  "plugins": [
+    {
+      "name": "greetingcard-md",
+      "source": "./",
+      "description": "greetingcard-md skill: a Markdown greeting → validate → theme previews → one print-ready folded card.",
+      "homepage": "https://isatimur.github.io/greetingcard-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

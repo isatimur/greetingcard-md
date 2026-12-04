@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>greetingcard-md</title>
+  <rect x="8" y="10" width="48" height="44" rx="5" fill="#ffffff" stroke="#101319" stroke-width="4"/>
+  <path d="M32 10h19a5 5 0 0 1 5 5v34a5 5 0 0 1-5 5H32z" fill="#1d3cf5"/>
+  <path d="M32 10v44" stroke="#101319" stroke-width="4"/>
+  <rect x="8" y="10" width="48" height="44" rx="5" fill="none" stroke="#101319" stroke-width="4"/>
+  <circle cx="44" cy="32" r="6" fill="#ffd23f"/>
+  <path d="M15 24h10M15 32h10M15 40h6" stroke="#101319" stroke-width="3" stroke-linecap="round"/>
+</svg>

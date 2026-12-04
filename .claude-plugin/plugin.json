@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "greetingcard-md",
+  "displayName": "Greetingcard MD",
+  "version": "0.1.0",
+  "description": "Write a greeting in Markdown and print a folded card at home. Half-fold and quarter-fold cards, five themes, one print-ready HTML file. Install: /plugin marketplace add isatimur/greetingcard-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/greetingcard-md/",
+  "repository": "https://github.com/isatimur/greetingcard-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

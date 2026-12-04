@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Greetingcard MD",
+      "description": "Write a greeting in Markdown and print a folded card at home.",
+      "skills": ["greetingcard-md"]
+    }
+  ]
+}

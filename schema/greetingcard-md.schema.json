@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/greetingcard-md/main/schema/greetingcard-md.schema.json",
+  "title": "Greetingcard MD front matter",
+  "description": "The settings at the top of a card file. The inside message is the Markdown below the front matter.",
+  "type": "object",
+  "required": ["headline"],
+  "additionalProperties": false,
+  "properties": {
+    "occasion": {
+      "enum": ["birthday", "thank-you", "new-baby", "sympathy", "holiday", "congratulations", "love", "general"],
+      "default": "general",
+      "description": "Picks the cover ornament."
+    },
+    "headline": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The big words on the front of the card." },
+    "subhead": { "type": "string", "maxLength": 80, "description": "One line under the headline." },
+    "back": { "type": "string", "maxLength": 100, "description": "The credit line on the back of the card." },
+    "fold": {
+      "enum": ["half", "quarter"],
+      "default": "half",
+      "description": "half: one landscape sheet, printed on both sides. quarter: one portrait sheet, printed on one side."
+    },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "theme": { "enum": ["botanica", "riso", "washi", "deco", "collage"], "default": "botanica" },
+    "art": {
+      "enum": ["balloons", "bloom", "moon", "sprig", "pine", "burst", "hearts"],
+      "description": "Use another cover ornament than the occasion's own."
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu mirror the card so it opens from the right."
+    }
+  }
+}

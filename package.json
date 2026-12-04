@@ -1,0 +1,49 @@
+{
+  "name": "greetingcard-md",
+  "version": "0.1.0",
+  "description": "Write a greeting in Markdown and print a folded card at home. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "greetingcard-md": "cli/greetingcard-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "greeting-card",
+    "printable",
+    "markdown",
+    "print",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/greetingcard-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/greetingcard-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/greetingcard-md/issues"
+  },
+  "license": "MIT"
+}
